@@ -8,3 +8,11 @@ sudo apt-get install -y nodejs
 If you want to install nodejs packages on a vagrant virtual machine, use
 
 `npm install package-you-want --save --no-bin-links`
+
+option how to save:
+
+```
+--save
+--save-dev
+--global
+```
