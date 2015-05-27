@@ -14,9 +14,9 @@
 # PuPHPet
 * [Generate setup files](PuPHPet)
 
-[[Console Emulator for Windows]]
-
-[[Compile Server]]
+# Compile Virtual Machine
+* [[Console Emulator for Windows]]
+* [[Compile Server]]
 
 # Nginx
 * [[Install Nginx]]
