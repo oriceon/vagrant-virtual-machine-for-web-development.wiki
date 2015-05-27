@@ -27,17 +27,12 @@
 * [[Install MySQL Percona]]
 * [[Install phpMyAdmin]]
 
-[[Install NodeJS]]
-
-[[Install ZeroMQ]]
-
-[[Install Beanstalkd]]
-
-[[Install Supervisor]]
-
-[[Install Redis Server]]
-
-[[Laravel installer]]
-
-[[Lumen installer]]
+# Other
+* [[Install NodeJS]]
+* [[Install ZeroMQ]]
+* [[Install Beanstalkd]]
+* [[Install Supervisor]]
+* [[Install Redis Server]]
+* [[Laravel installer]]
+* [[Lumen installer]]
 
